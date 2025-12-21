@@ -3,22 +3,44 @@
 </p>
 
 # Indrajeet Sunil Chavan
-### Full-Stack Engineer | Building scalable applications from server to screen.
 
-I'm an Aspiring Full Stack Developer passionate about end-to-end app development. I'm a technology enthusiast with strong foundational knowledge in mobile app development, UI/UX design, and backend integration. I am seeking an opportunity to contribute my technical skills and creativity to innovative software projects.
+### Java Full-Stack Developer | Building Scalable Backend & Frontend Applications
 
-Feel free to check out my projects and contributions below!
+I'm an aspiring Java Full Stack Developer passionate about building end-to-end applications using modern technologies like **Java, Spring Boot, React, and MySQL**. I love solving real-world problems through clean architecture, REST APIs, and efficient backend design.  
 
-### 💻 Technologies & Tools
+I am actively seeking opportunities to apply my technical skills, creativity, and problem-solving abilities to impactful software projects.
 
-Here are some of the technologies I work with:
+---
 
-* **Programming Languages:** Java, Python, C
-* **Web Technologies:** HTML, CSS, JavaScript
-* **Android Tools:** Flutter, Android Studio, Room Database, Firebase
-* **APIs & Networking:** REST APIs, JSON
-* **Tools & Platforms:** Git, GitHub
-  
+## 🚀 Technologies & Tools
+
+### **Programming Languages**
+- Java (Core + OOP + Collections)
+- JavaScript
+- Python (Basic)
+- C (Basic)
+
+### **Backend Development**
+- Spring Boot  
+- Hibernate / JPA  
+- RESTful APIs  
+- Maven  
+- Postman  
+
+### **Frontend Development**
+- HTML, CSS, JavaScript  
+- React (Basics)
+
+### **Databases**
+- MySQL  
+- PostgreSQL  
+
+### **Developer Tools**
+- Git, GitHub  
+- VS Code, IntelliJ IDEA  
+- MySQL Workbench  
+- Figma (UI/UX Basics)
+
 Connect with Me
 
 [<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">](https://www.linkedin.com/in/indrachavan)
