@@ -84,7 +84,7 @@ Currently focused on:
 ## Connect With Me
 
 LinkedIn:
-https://linkedin.com/in/
+https://linkedin.com/in/indrachavan
 
 Portfolio:
 https://yourportfolio.com
