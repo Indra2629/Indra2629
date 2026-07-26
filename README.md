@@ -64,52 +64,6 @@ Currently focused on:
 
 # Featured Projects
 
-## AI Resume Analyzer
-LLM-powered resume analysis with ATS scoring and improvement suggestions.
-
-Tech:
-React • FastAPI • LangChain • OpenAI
-
----
-
-## AI Research Assistant
-Chat with PDFs using Retrieval-Augmented Generation.
-
-Tech:
-Python • FastAPI • ChromaDB • LangChain
-
----
-
-## Multi-Agent Travel Planner
-Autonomous AI travel planner using multiple AI agents.
-
-Tech:
-React • LangGraph • FastAPI
-
----
-
-## AI Coding Assistant
-Autonomous coding assistant with planning, memory, and tool calling.
-
-Tech:
-Python • FastAPI • Docker
-
----
-
-## AI Customer Support Agent
-Enterprise AI chatbot with memory and knowledge base.
-
-Tech:
-React • FastAPI • PostgreSQL
-
----
-
-## AI SaaS Dashboard
-Modern AI dashboard with authentication and analytics.
-
-Tech:
-React • Tailwind CSS
-
 ---
 
 ## Currently Learning
@@ -126,10 +80,10 @@ React • Tailwind CSS
 ## Connect With Me
 
 LinkedIn:
-https://linkedin.com/in/yourusername
+https://linkedin.com/in/
 
 Portfolio:
 https://yourportfolio.com
 
 Email:
-yourmail@gmail.com
+indrajeetchavan137@gmail.com
