@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.png" alt="Banner" width="100%">
+</p>
+
 # Hi 👋, I'm Indrajeet Chavan
 
 ## AI Engineer | Frontend Developer | Python | React | FastAPI | LLMs | RAG | AI Agents
