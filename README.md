@@ -1,93 +1,38 @@
-<p align="center">
-  <img src="./banner.png" alt="Banner" width="100%">
-</p>
+![Indrajeet S. Chavan — Data Analyst | Power BI, SQL, Advanced Excel and Python. Simulated campaign signups rose from 4,398 in June to 5,163 in August 2026.](./analytics-banner.svg)
 
-# Hi 👋, I'm Indrajeet Chavan
+[**Portfolio**](https://indra2629.github.io/my-portfolio/) · [LinkedIn](https://www.linkedin.com/in/indrachavan) · [Résumé](https://indra2629.github.io/my-portfolio/assets/resumeindra.pdf)
 
-## AI Engineer | Frontend Developer | Python | React | FastAPI | LLMs | RAG | AI Agents
+I'm a Computer Science and Engineering graduate from Vishwakarma University, Pune. I build dashboards and use SQL to check the numbers behind them. I'm looking for **Data Analyst and Business Intelligence roles**.
 
-I am a Computer Engineering student passionate about building production-ready AI applications using Large Language Models, AI Agents, Retrieval-Augmented Generation (RAG), and modern frontend technologies.
+## Selected projects
 
-Currently focused on:
-- 🤖 Generative AI
-- 🧠 AI Agents
-- 📚 Retrieval-Augmented Generation (RAG)
-- ⚡ FastAPI
-- ⚛️ React & Next.js
-- 🐳 Docker
+### [Operations SLA & Backlog Analysis](https://github.com/Indra2629/-Operations-SLA-Backlog-Analysis)
 
----
+**Advanced Excel · Power Query · PostgreSQL**
 
-## Tech Stack
+Which queue needs attention first? I combined four weekly exports into 2,500 unique simulated tickets and validated six KPIs in PostgreSQL. SLA attainment came to **84.62% against a 90% target**, with Fraud Review a priority for improvement.
 
-### Languages
-- Python
-- JavaScript
-- TypeScript
-- SQL
+### [Campaign Performance Dashboard](https://github.com/Indra2629/campaign-performance-dashboard)
 
-### Frontend
-- React
-- Next.js
-- HTML
-- CSS
-- Tailwind CSS
+**Power BI · Power Query · DAX**
 
-### Backend
-- FastAPI
-- Node.js
-- Express.js
+Which channel turns clicks into signups most efficiently? Across 1,380 simulated records, Google Search generated **7,325 signups** and email had the lowest cost per signup at **₹13.52**. The chart above shows monthly signups across all five channels.
 
-### AI Engineering
-- OpenAI
-- Hugging Face
-- LangChain
-- LangGraph
-- MCP
-- RAG
-- Prompt Engineering
-- Vector Databases
-- AI Agents
-- LoRA Fine-tuning
+## Skills
 
-### Databases
-- PostgreSQL
-- SQLite
-- ChromaDB
-- FAISS
+| Area | Tools and techniques |
+| --- | --- |
+| Business intelligence | Power BI, DAX, Power Query, star schemas, KPI reporting |
+| Advanced Excel | PivotTables, PivotCharts, XLOOKUP, SUMIFS, COUNTIFS |
+| SQL | PostgreSQL, MySQL, Snowflake, joins, CTEs, window functions |
+| Python | Pandas, NumPy, Matplotlib, Seaborn, exploratory data analysis |
+| Engineering | ETL, data validation, Git, GitHub, Java, React, REST APIs |
 
-### Tools
-- Git
-- GitHub
-- Docker
-- Linux
-- Postman
-- VS Code
+## Education and certifications
 
----
+**B.Tech in Computer Science and Engineering** · Vishwakarma University, Pune · 2022–2026
 
-# Featured Projects
-
----
-
-## Currently Learning
-
-- AI Agents
-- LangGraph
-- MCP
-- Fine-tuning LLMs
-- AI Evaluation
-- Multi-Agent Systems
-
----
-
-## Connect With Me
-
-LinkedIn:
-https://linkedin.com/in/indrachavan
-
-Portfolio:
-https://yourportfolio.com
-
-Email:
-indrajeetchavan137@gmail.com
+- SQL (Advanced) — HackerRank
+- Advanced Python Course — Simplilearn SkillUp
+- Data Fundamentals — IBM SkillsBuild
+- Databricks Fundamentals Accreditation — Databricks
