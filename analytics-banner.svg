@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Indrajeet S. Chavan, Data Analyst. Simulated signups increased from 4398 in June to 5163 in August.">
-<defs><linearGradient id="bg"><stop stop-color="#0b1429"/><stop offset="1" stop-color="#192950"/></linearGradient></defs>
-<rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Indrajeet S. Chavan, Data Analyst. Workflow from source tables to SQL analysis and dashboards.">
+<defs><linearGradient id="bg" x2="1" y2=".5"><stop stop-color="#0b1529"/><stop offset="1" stop-color="#152f51"/></linearGradient><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#7ecfff" opacity=".24"/></pattern></defs>
+<rect width="1200" height="300" rx="20" fill="url(#bg)"/><rect x="640" width="560" height="300" fill="url(#dots)"/>
 <g font-family="Segoe UI,Arial,sans-serif" fill="#f3f7ff">
-<text x="52" y="70" font-size="22" font-weight="bold" fill="#63e4de" letter-spacing="4">DATA ANALYST</text>
-<text x="48" y="150" font-size="61" font-weight="bold" letter-spacing="-2">Indrajeet S. Chavan</text>
-<text x="52" y="206" font-size="26" fill="#c7d8ed">Power BI  ·  SQL  ·  Advanced Excel  ·  Python</text>
-<text x="52" y="268" font-size="21" fill="#93aace">Business intelligence  /  Pune, India</text>
-<path d="M698 45V275" stroke="#425678"/>
-<g text-anchor="middle" font-size="19"><text x="946" y="49" fill="#c7d8ed" letter-spacing="1">SIMULATED SIGNUPS · 2026</text>
-<g transform="translate(818 0)"><rect x="-41" y="115.64705882352942" width="82" height="129.35294117647058" rx="5" fill="#608be5"/><text y="104.64705882352942">4,398</text><text y="274">Jun</text></g><g transform="translate(944 0)"><rect x="-41" y="95.58823529411765" width="82" height="149.41176470588235" rx="5" fill="#64b9f9"/><text y="84.58823529411765">5,080</text><text y="274">Jul</text></g><g transform="translate(1070 0)"><rect x="-41" y="93.14705882352942" width="82" height="151.85294117647058" rx="5" fill="#57e2cd"/><text y="82.14705882352942">5,163</text><text y="274">Aug</text></g>
-</g></g></svg>
+<path d="M52 65h42" stroke="#49ddc4" stroke-width="5"/><text x="112" y="73" font-size="22" font-weight="bold" fill="#6ce9da" letter-spacing="4">DATA ANALYST</text>
+<text x="48" y="155" font-size="62" font-weight="bold" letter-spacing="-2">Indrajeet S. Chavan</text>
+<text x="52" y="212" font-size="27" fill="#c3d8f7">Business intelligence &amp; reporting</text>
+<text x="52" y="255" font-size="20" fill="#a1bddc">Pune, India</text>
+<g transform="translate(693 86)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path d="M107 53h60l-10 -10m10 10l-10 10m112 -10h60l-10 -10m10 10l-10 10" fill="none" stroke="#83a2c2"/>
+<g transform="translate(0 0)"><rect width="106" height="106" rx="23" fill="#10213c" stroke="#345477" stroke-width="2"/><g fill="none" stroke="#62e0c8"><path d="M25 28h56v50H25zM25 44h56M25 61h56M43 44v34M62 44v34"/></g><text x="53" y="145" font-size="19" text-anchor="middle">Tables</text></g><g transform="translate(163 0)"><rect width="106" height="106" rx="23" fill="#10213c" stroke="#345477" stroke-width="2"/><g fill="none" stroke="#87b9ff"><ellipse cx="53" cy="34" rx="26" ry="10"/><path d="M27 34v38a26 10 0 0 0 52 0V34M27 53a26 10 0 0 0 52 0"/></g><text x="53" y="145" font-size="19" text-anchor="middle">SQL</text></g><g transform="translate(326 0)"><rect width="106" height="106" rx="23" fill="#10213c" stroke="#345477" stroke-width="2"/><g fill="none" stroke="#ffce62"><path d="M26 76h55M33 65V51M53 65V36M73 65V23" stroke-width="8"/></g><text x="53" y="145" font-size="19" text-anchor="middle">Dashboards</text></g></g></g></svg>
